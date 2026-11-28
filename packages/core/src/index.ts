@@ -29,3 +29,4 @@ export * from './bank-exports.ts';
 export * from './export.ts';
 export * from './alerts.ts';
 export * from './sync-schedule.ts';
+export * from './safe-to-spend.ts';
